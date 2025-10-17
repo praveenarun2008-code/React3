@@ -1,0 +1,100 @@
+.app-root {
+	max-width: 1100px;
+	margin: 32px auto;
+	padding: 20px;
+}
+
+.app-root.simple { font-family: Arial, Helvetica, sans-serif }
+
+.app-header h1 {
+	margin: 0 0 8px 0;
+	font-size: 1.8rem;
+}
+
+.app-main {
+	display: grid;
+	grid-template-columns: 1fr 360px; /* form | preview */
+	gap: 24px;
+	margin-top: 18px;
+	align-items: start;
+}
+.user-form {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	background: #ffffff;
+	padding: 18px;
+	border-radius: 10px;
+	color: #111;
+	box-shadow: 0 6px 18px rgba(17, 24, 39, 0.06);
+}
+
+.user-form .field { display:flex; flex-direction:column }
+.user-form .label { font-weight:600; margin-bottom:6px }
+.user-form .help { font-size:0.85rem; color:#555; margin-top:6px }
+
+.input { font-size:1rem }
+
+.user-form label {
+	display: flex;
+	flex-direction: column;
+}
+
+
+.user-form input[type="text"],
+.user-form input[type="email"],
+.user-form textarea,
+.input {
+	margin-top: 0;
+	padding: 10px 12px;
+	border-radius: 6px;
+	border: 1px solid #ccd6dd;
+	background: white;
+	color: inherit;
+	resize: vertical;
+}
+
+.user-form textarea { min-height: 100px }
+
+.checkbox-label { display:flex; align-items:center; gap:8px }
+
+
+.form-actions { margin-top: 8px; display:flex; gap:8px }
+
+.btn { padding:8px 12px; border-radius:6px; border:1px solid #ccd6dd; background:#fff; cursor:pointer }
+.btn.primary { background:#4b8cff; color:white; border-color:#4b8cff }
+
+.error { color:#d9534f; font-size:0.9rem; margin-top:6px }
+.success { color:#2b8a3e; margin-top:10px; font-weight:600 }
+
+/* Preview card */
+
+.preview-card {
+	background: #ffffff;
+	padding: 18px;
+	border-radius: 10px;
+	color: #111;
+	border: 1px solid #e9eef3;
+	box-shadow: 0 6px 18px rgba(17, 24, 39, 0.04);
+	width: 100%;
+	max-width: 360px;
+}
+
+.preview-title { margin:0 0 8px 0 }
+.preview-line { margin:6px 0 }
+.preview-line strong { width:80px; display:inline-block }
+
+.muted { color:#6b7280 }
+
+
+@media (max-width: 880px) {
+	.app-main { grid-template-columns: 1fr; }
+	.preview-card { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+	.app-root { padding:12px }
+	.input { font-size: 0.95rem }
+}
+
+
